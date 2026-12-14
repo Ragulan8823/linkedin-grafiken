@@ -2,3 +2,6 @@ KW | Tag | Foto/Grafik | Hook
 KW50 | Mo 07.12. | Grafik mo_zinsupdate.jpg | Zinsupdate + CB-B (Warten auf den perfekten Zeitpunkt) | 3,3 %. Und alle warten auf bessere Zinsen.
 KW50 | Mi 09.12. | SHW00043.jpeg | CB-G | Mein Fehler: zu schnell zugesagt.
 KW50 | Fr 11.12. | SHW00070.jpeg | CB-A | 1.800 € netto. Alleinerziehend. Viele Absagen.
+KW51 | Mo 14.12. | Grafik mo_zinsupdate.jpg | Zinsupdate + CB-C (Medien machen Angst) | Donnerstag entscheidet die EZB. Und alle bekommen Angst.
+KW51 | Mi 16.12. | SHW00086.jpeg | CB-D (Eigenkapital vs. Kaufnebenkosten) | Eigenkapital ist nicht das Problem.
+KW51 | Fr 18.12. | SHW00092.jpeg | CB-F (Gegenwind beim ersten Kauf) | „Wollt ihr jetzt schon kaufen?“
